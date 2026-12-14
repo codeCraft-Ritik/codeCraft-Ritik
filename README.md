@@ -9,7 +9,7 @@
 
 ### Building intelligent systems. Engineering meaningful experiences.
 
-**Full-Stack Developer · Data Analytics · Applied AI/ML Engineer**
+**Full-Stack Web Developer · Data Analytics · Applied AI/ML Engineer**
 
 <br/>
 
