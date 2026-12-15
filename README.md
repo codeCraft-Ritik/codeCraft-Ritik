@@ -45,7 +45,7 @@
 
 </div>
 
-I'm **Ritik Kumar**, a BCA student specializing in Data Analytics at **Amity University, Noida**, with a strong interest in full-stack engineering, data science, and applied artificial intelligence.
+I'm **Ritik Kumar**, a BCA student specializing in Data Analytics , with a strong interest in full-stack engineering, data science, and applied artificial intelligence.
 
 I enjoy working across the entire development lifecycle — from designing responsive interfaces and engineering backend APIs to building machine learning pipelines and integrating LLM-powered applications.
 
