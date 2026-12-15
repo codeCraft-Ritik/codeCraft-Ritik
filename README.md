@@ -468,21 +468,6 @@ My focus areas include:
 
 ---
 
-## Education & Credentials
-
-**Bachelor of Computer Applications (BCA) — Data Analytics**
-
-Amity University, Noida  
-July 2024 – Present
-
-<sub>CGPA: 8.57 / 10</sub>
-
-**Professional Credential**
-
-- TCS iON Certificate of Internship — Applied Industry Projects (135 Hours), May 2026.
-
----
-
 ## Beyond the Code
 
 <div align="center">
