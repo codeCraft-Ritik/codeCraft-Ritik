@@ -7,7 +7,7 @@
 
 # Ritik Kumar
 
-### Building intelligent systems. Engineering meaningful experiences.
+### Building intelligent systems. Engineering meaningful experiences
 
 **Full-Stack Web Developer · Data Analytics · Applied AI/ML Engineer**
 
