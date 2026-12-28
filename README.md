@@ -1,514 +1,280 @@
-<!-- =========================================================
-     RITIK KUMAR | GITHUB PROFILE README
-     Premium dark • Minimal • Engineering focused
-========================================================== -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=252&color=0:071A32,48:4630A4,100:007E91&text=Ritik%20Kumar&fontSize=74&fontColor=FFFFFF&fontAlignY=30&desc=Building%20intelligent%20systems.%20Engineering%20meaningful%20experiences.&descSize=20&descAlignY=52&animation=fadeIn" alt="Ritik Kumar — Building intelligent systems. Engineering meaningful experiences.">
 
 <div align="center">
 
-# Ritik Kumar
+**Full-Stack Web Developer &nbsp; · &nbsp; Data Analytics &nbsp; · &nbsp; Applied AI/ML Engineer**
 
-### Building intelligent systems. Engineering meaningful experiences.
+<a href="https://new-portfolio-2026-sigma-puce.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-67E8F9?style=for-the-badge&logo=safari&logoColor=101827" alt="Portfolio"></a>
+<a href="https://www.linkedin.com/in/ritikkumar-21dec/"><img src="https://img.shields.io/badge/LINKEDIN-A5B4FC?style=for-the-badge&logoColor=101827" alt="LinkedIn"></a>
+<a href="mailto:kritik2131@gmail.com"><img src="https://img.shields.io/badge/EMAIL-C4B5FD?style=for-the-badge&logo=gmail&logoColor=101827" alt="Email"></a>
 
-**Full-Stack Web Developer · Data Analytics · Applied AI/ML Engineer**
+<img src="https://komarev.com/ghpvc/?username=codeCraft-Ritik&style=flat-square&color=0E7490&label=PROFILE+VIEWS" alt="Profile views">
+<img src="https://img.shields.io/github/followers/codeCraft-Ritik?style=flat-square&label=FOLLOWERS&color=4F46E5" alt="Followers">
+<img src="https://img.shields.io/github/stars/codeCraft-Ritik?style=flat-square&label=STARS&color=7C3AED" alt="Stars">
 
-<br/>
+<img width="100%" src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=600&size=21&duration=3000&pause=1200&color=38BDF8&center=true&vCenter=true&width=720&height=58&lines=React+interfaces.+Python+APIs.+ML+models.;InsightAI+%2F+Ask+a+spreadsheet+a+question.;ResQnet+AI+%2F+Route+around+a+flooded+road.;Open+source+%2F+Reproduce.+Fix.+Test." alt="Full-stack development, applied ML and open source">
 
-<a href="https://new-portfolio-2026-sigma-puce.vercel.app/">
-  <img src="https://img.shields.io/badge/PORTFOLIO-Explore-FFFFFF?style=for-the-badge&logo=safari&logoColor=000000" />
-</a>
-<a href="https://www.linkedin.com/in/ritikkumar-21dec/">
-  <img src="https://img.shields.io/badge/LINKEDIN-Connect-FFFFFF?style=for-the-badge&logo=linkedin&logoColor=0A66C2" />
-</a>
-<a href="mailto:kritik2131@gmail.com">
-  <img src="https://img.shields.io/badge/EMAIL-Contact-FFFFFF?style=for-the-badge&logo=gmail&logoColor=EA4335" />
-</a>
-
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=codeCraft-Ritik&style=flat&color=64748B&label=PROFILE+VIEWS" />
-<img src="https://img.shields.io/github/followers/codeCraft-Ritik?style=flat&color=64748B&label=FOLLOWERS" />
-<img src="https://img.shields.io/github/stars/codeCraft-Ritik?style=flat&color=64748B&label=STARS" />
-
-<br/><br/>
-
-<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=500&size=17&duration=3000&pause=900&color=60A5FA&center=true&vCenter=true&width=750&height=40&lines=Full-Stack+Development;Data+Analytics+%26+Intelligence;Applied+AI%2FML+Engineering;LLMs%2C+RAG+%26+Intelligent+Systems;Building+Solutions+That+Matter" />
+[**Projects**](#selected-engineering-projects) &nbsp; / &nbsp; [**Experience**](#professional-experience) &nbsp; / &nbsp; [**Stack**](#technology-landscape) &nbsp; / &nbsp; [**Open source**](#open-source--community) &nbsp; / &nbsp; [**Analytics**](#github-analytics)
 
 </div>
-
----
-
-<div align="center">
 
 ## About Me
 
-*Curiosity drives the engineering. Impact defines the outcome.*
+I'm **Ritik Kumar**, a BCA student specialising in **Data Analytics** at Amity University Online. I build responsive web applications, backend APIs and machine learning pipelines.
 
-</div>
+**What can someone do with a prediction?** That question connects my projects. In my logistics work, it means identifying a delivery that might arrive late. In ResQnet AI, it means showing how a flooded road changes the route to a shelter.
 
-I'm **Ritik Kumar**, a BCA student specializing in Data Analytics , with a strong interest in full-stack engineering, data science, and applied artificial intelligence.
-
-I enjoy working across the entire development lifecycle — from designing responsive interfaces and engineering backend APIs to building machine learning pipelines and integrating LLM-powered applications.
-
-My approach combines analytical thinking, practical software development, and continuous experimentation to turn complex problems into useful products.
-
-- 🎓 **Education:** BCA – Data Analytics | CGPA: 8.57/10
-- 💻 **Core focus:** Full-Stack Development, Python, Data Analytics and AI/ML
-- 🧠 **AI interests:** LLMs, RAG, NLP, Predictive Modeling and Deep Learning
-- 🌐 **Community:** Open-source contributor and collaborative developer
-- 🚀 **Experience:** TCS iON Applied Industry Project – 135 hours
-
----
+| Education | Industry project | Open source |
+|:---:|:---:|:---:|
+| **8.57 / 10** CGPA | **135 hours** at TCS iON | **1,100+** contributions across **37** repositories |
 
 ## Engineering Focus
 
-<table width="100%">
+<table>
 <tr>
 <td width="50%" valign="top">
-
-### ◉ Full-Stack Engineering
-
-- React.js, Next.js and TypeScript
-- Node.js, Express.js and FastAPI
-- REST API and microservices
-- MVC architecture
-- JWT and OAuth 2.0 authentication
-- Responsive UI development
-- MongoDB and SQL databases
-
+  <h3>01 &nbsp; Full-stack engineering</h3>
+  <p>Responsive interfaces with React, Next.js and TypeScript. REST APIs and microservices with Node.js, Express and FastAPI.</p>
+  <sub>MVC · JWT · OAuth 2.0 · MongoDB · SQL</sub>
 </td>
 <td width="50%" valign="top">
-
-### ◉ AI & Machine Learning
-
-- Machine Learning pipelines
-- Predictive modeling
-- NLP and LLM applications
-- Retrieval-Augmented Generation
-- CNN and RNN fundamentals
-- Model explainability with TreeSHAP
-- Intelligent data applications
-
+  <h3>02 &nbsp; AI &amp; machine learning</h3>
+  <p>Predictive models, multilingual NLP, local LLM applications and retrieval-augmented generation. I use TreeSHAP to explain predictions.</p>
+  <sub>scikit-learn · PyTorch · CNN and RNN fundamentals</sub>
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
-
-### ◉ Data Analytics & Intelligence
-
-- Exploratory Data Analysis
-- Data cleaning and preprocessing
-- Statistical analysis
-- KPI and analytical dashboards
-- Data visualization
-- Web scraping
-- Automated reporting
-
+<td valign="top">
+  <h3>03 &nbsp; Data analytics</h3>
+  <p>Web scraping, data cleaning, exploratory analysis and statistical analysis. I turn the results into KPI dashboards and automated reports.</p>
+  <sub>pandas · NumPy · Plotly · Jupyter</sub>
 </td>
-<td width="50%" valign="top">
-
-### ◉ Engineering & Infrastructure
-
-- Docker and containerization
-- Git and GitHub workflows
-- API testing with Postman
-- Cloud deployment
-- Authentication and security
-- Payment gateway integration
-- Email and file management APIs
-
+<td valign="top">
+  <h3>04 &nbsp; Infrastructure</h3>
+  <p>Containerised deployments, API testing and Git workflows. I integrate authentication, payments, email and media storage.</p>
+  <sub>Docker · Postman · GitHub · Vercel · Render</sub>
 </td>
 </tr>
 </table>
-
----
 
 ## Professional Experience
 
-### TCS iON — Applied Industry Project Internship
+### [TCS iON · Applied Industry Project Internship](https://github.com/codeCraft-Ritik/TCS-Logistics-BigData-Project)
 
-**Industry Project Intern (Remote) | April 2026 – May 2026**
+**Industry Project Intern** &nbsp; · &nbsp; Remote &nbsp; · &nbsp; April–May 2026 &nbsp; · &nbsp; 135 hours
 
-<sub>Tata Consultancy Services · 135 Hours · Python & Data Analytics</sub>
+![TCS iON](https://img.shields.io/badge/TCS_iON-Industry_Project-155E75?style=flat-square) ![Completed](https://img.shields.io/badge/135_hours-Completed-4F46E5?style=flat-square) ![Certificate](https://img.shields.io/badge/Certificate-Digital_Credential-6D28D9?style=flat-square)
 
-**Project: End-to-End Cloud Big Data Solution for Real-Time Logistics Intelligence**
+*End-to-End Cloud Big Data Solution for Real-Time Logistics Intelligence*
 
-Completed a 135-hour industry project focused on analyzing logistics operations and developing data-driven fleet intelligence solutions.
+I combined **14 datasets** covering **85,410 trips**, 124 drivers, 92 trucks and 58 routes. My Python pipeline generates CSV reports and dashboards for driver performance, fleet utilisation and route profitability.
 
-**Project Highlights**
+| Question | Model | Project result |
+|---|---|---:|
+| How much fuel will the trip need? | Gradient Boosting Regressor | **0.9669 R²** |
+| Will the delivery arrive late? | Random Forest Classifier | **81.58% accuracy** |
 
-- Analyzed **14 datasets** containing over **85,410 trip records** across 124 drivers, 92 trucks and 58 routes.
-- Developed a Gradient Boosting fuel prediction model achieving an **R² score of 0.967**.
-- Built a Random Forest delay prediction model achieving **81.6% accuracy**.
-- Created driver, fleet and route-profitability KPI dashboards.
-- Developed an end-to-end Python analytics pipeline with automated CSV reporting.
+<details>
+<summary><strong>Explore the fleet dashboard and reports</strong></summary>
 
-**Technology:** Python · Pandas · Scikit-learn · Matplotlib · Jupyter Notebook
+![Fleet utilisation, fuel efficiency and trip metrics](https://raw.githubusercontent.com/codeCraft-Ritik/TCS-Logistics-BigData-Project/main/Docs/Fleet_Dashboard.png)
 
-<div align="left">
+[Driver performance](https://github.com/codeCraft-Ritik/TCS-Logistics-BigData-Project/blob/main/Docs/Driver_Dashboard.png) · [Route profitability](https://github.com/codeCraft-Ritik/TCS-Logistics-BigData-Project/blob/main/Docs/Route_Dashboard.png) · [KPI summary](https://github.com/codeCraft-Ritik/TCS-Logistics-BigData-Project/blob/main/Docs/KPI_Summary_Table.png)
 
-<img src="https://img.shields.io/badge/TCS_iON-Industry_Project-2563EB?style=flat-square" />
-<img src="https://img.shields.io/badge/135_Hours-Completed-0F766E?style=flat-square" />
-<img src="https://img.shields.io/badge/Certificate-Digital_Credential-64748B?style=flat-square" />
+</details>
 
-</div>
-
----
+<sub>Python · pandas · scikit-learn · Matplotlib · Jupyter Notebook</sub>
 
 ## Currently in the Lab
 
-<table width="100%">
-<tr>
-<td width="50%" valign="top">
+### [InsightAI](https://github.com/codeCraft-Ritik/InsightAI) &nbsp; / &nbsp; From spreadsheet to prediction
 
-### ◈ Building — InsightAI
+I'm building a workflow that lets someone upload a CSV or Excel file, inspect its quality, train a model, ask questions through a local LLM and export a PDF report.
 
-An enterprise-oriented AI data intelligence and AutoML platform.
+<details>
+<summary><strong>Inside the code · How does InsightAI choose an ML task?</strong></summary>
 
-- Automated data ingestion and cleaning.
-- Exploratory data analysis.
-- Predictive machine learning.
-- Conversational data querying.
-- Local LLM integration with RAG.
-- Automated executive PDF reports.
-- Docker-based deployment.
+When the user leaves the task unspecified, the API inspects the target column. Here are three cases from the same kind of logistics dataset.
 
-</td>
-<td width="50%" valign="top">
+| Selected target | What the API sees | Task |
+|---|---|---|
+| No target | Rows to group | Clustering |
+| Delivery late | Two possible labels | Classification |
+| Fuel used | Numeric values with more than 15 distinct entries | Regression |
 
-### ◈ Exploring — Applied AI Engineering
+The threshold is a heuristic. A numeric customer ID can also have hundreds of unique values, so the API lets the user specify a task directly.
 
-Going deeper into intelligent application development.
+[Read the task selection code →](https://github.com/codeCraft-Ritik/InsightAI/blob/main/backend/routes/ml.py)
 
-- Advanced Python and ML workflows.
-- Deep learning architectures.
-- LLM application engineering.
-- RAG and embedding systems.
-- Explainable AI.
-- Backend and system architecture.
-- Production-ready AI systems.
+</details>
 
-</td>
-</tr>
-</table>
-
----
+**Exploring next** &nbsp; Embedding retrieval, RAG evaluation, explainable AI, deep learning architectures and reliable APIs for serving ML models.
 
 ## Technology Landscape
 
-*Tools are selected based on the problem, not the trend.*
-
-### Programming Languages
-
-<div align="left">
-<img src="https://skillicons.dev/icons?i=python,java,js,ts,c,html,css&theme=dark" />
-</div>
-
-### Frontend Engineering
-
-<div align="left">
-<img src="https://skillicons.dev/icons?i=react,nextjs,redux,vite,tailwind&theme=dark" />
-</div>
-
-### Backend & API Engineering
-
-<div align="left">
-<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi&theme=dark" />
-<br/><br/>
-<img src="https://img.shields.io/badge/REST_APIs-0D1117?style=flat-square&logo=fastapi&logoColor=009688" />
-<img src="https://img.shields.io/badge/Microservices-0D1117?style=flat-square&logo=serverless&logoColor=FD5750" />
-<img src="https://img.shields.io/badge/MVC_Architecture-0D1117?style=flat-square&logo=codeigniter&logoColor=EF4223" />
-<img src="https://img.shields.io/badge/JWT_Authentication-0D1117?style=flat-square&logo=jsonwebtokens&logoColor=white" />
-<img src="https://img.shields.io/badge/OAuth_2.0-0D1117?style=flat-square&logo=auth0&logoColor=EB5424" />
-</div>
-
-### AI, Machine Learning & Deep Learning
-
-<div align="left">
-<img src="https://img.shields.io/badge/Scikit--Learn-0D1117?style=flat-square&logo=scikitlearn&logoColor=F7931E" />
-<img src="https://img.shields.io/badge/PyTorch-0D1117?style=flat-square&logo=pytorch&logoColor=EE4C2C" />
-<img src="https://img.shields.io/badge/LLMs-0D1117?style=flat-square&logo=openai&logoColor=white" />
-<img src="https://img.shields.io/badge/RAG-0D1117?style=flat-square&logo=databricks&logoColor=FF3621" />
-<img src="https://img.shields.io/badge/NLP-0D1117?style=flat-square&logo=spacy&logoColor=09A3D5" />
-<img src="https://img.shields.io/badge/CNN-0D1117?style=flat-square&logo=pytorch&logoColor=EE4C2C" />
-<img src="https://img.shields.io/badge/RNN-0D1117?style=flat-square&logo=pytorch&logoColor=EE4C2C" />
-<img src="https://img.shields.io/badge/TreeSHAP-0D1117?style=flat-square&logo=python&logoColor=3776AB" />
-<img src="https://img.shields.io/badge/Random_Forest-0D1117?style=flat-square&logo=scikitlearn&logoColor=F7931E" />
-<img src="https://img.shields.io/badge/Gradient_Boosting-0D1117?style=flat-square&logo=scikitlearn&logoColor=F7931E" />
-<img src="https://img.shields.io/badge/SVM-0D1117?style=flat-square&logo=scikitlearn&logoColor=F7931E" />
-<img src="https://img.shields.io/badge/Ollama-0D1117?style=flat-square&logo=ollama&logoColor=white" />
-<img src="https://img.shields.io/badge/LangChain-0D1117?style=flat-square&logo=langchain&logoColor=white" />
-</div>
-
-### Data Analytics & Visualization
-
-<div align="left">
-<img src="https://img.shields.io/badge/Pandas-0D1117?style=flat-square&logo=pandas&logoColor=150458" />
-<img src="https://img.shields.io/badge/NumPy-0D1117?style=flat-square&logo=numpy&logoColor=013243" />
-<img src="https://img.shields.io/badge/Matplotlib-0D1117?style=flat-square&logo=python&logoColor=3776AB" />
-<img src="https://img.shields.io/badge/Seaborn-0D1117?style=flat-square&logo=python&logoColor=3776AB" />
-<img src="https://img.shields.io/badge/Plotly-0D1117?style=flat-square&logo=plotly&logoColor=3F4F75" />
-<img src="https://img.shields.io/badge/Jupyter-0D1117?style=flat-square&logo=jupyter&logoColor=F37626" />
-<img src="https://img.shields.io/badge/EDA-0D1117?style=flat-square&logo=databricks&logoColor=white" />
-<img src="https://img.shields.io/badge/KPI_Dashboards-0D1117?style=flat-square&logo=tableau&logoColor=E97627" />
-</div>
-
-### Databases & Data Storage
-
-<div align="left">
-<img src="https://skillicons.dev/icons?i=mongodb,mysql,sqlite&theme=dark" />
-</div>
-
-### DevOps, Tools & Integrations
-
-<div align="left">
-<img src="https://skillicons.dev/icons?i=git,github,docker,postman,vscode,vercel&theme=dark" />
-<br/><br/>
-<img src="https://img.shields.io/badge/Render-0D1117?style=flat-square&logo=render&logoColor=white" />
-<img src="https://img.shields.io/badge/Cloudinary-0D1117?style=flat-square&logo=cloudinary&logoColor=3448C5" />
-<img src="https://img.shields.io/badge/Razorpay-0D1117?style=flat-square&logo=razorpay&logoColor=3395FF" />
-<img src="https://img.shields.io/badge/Nodemailer-0D1117?style=flat-square&logo=gmail&logoColor=EA4335" />
-</div>
-
----
-
-## Selected Engineering Projects
-
-<div align="center">
-
-### Turning ideas into working software.
-
-*Selected projects across AI engineering, full-stack development and intelligent data systems.*
-
-</div>
-
-<table width="100%">
+<table>
 <tr>
 <td width="50%" valign="top">
-
-### ◈ ResQnet AI
-
-**Ocean & Coastal Disaster Intelligence Platform**
-
-<sub>Smart India Hackathon 2025 · SIH25039 · MoES</sub>
-
-A disaster-intelligence platform designed to support coastal emergency response by combining multiple data sources and intelligent risk analysis.
-
-**Engineering Highlights**
-
-- Integrated 7 INCOIS, IMD, ISRO, satellite, buoy and citizen data feeds.
-- Designed an 8-stage emergency response pipeline.
-- Implemented Bayesian evidence fusion.
-- Built TreeSHAP-based explainable risk scoring.
-- Developed multilingual NLP distress parsing.
-- Implemented A* evacuation route planning.
-- Added four-role JWT access control.
-- Achieved 20 passing tests.
-
-**Stack:** React 18 · TypeScript · FastAPI · Python · TreeSHAP · A* · WebSockets · JWT · Docker
-
+  <strong>Languages &amp; web standards</strong><br><br>
+  <img src="https://skillicons.dev/icons?i=py,js,ts,cpp,java,c,html,css&theme=dark&perline=4" alt="Python, JavaScript, TypeScript, C++, Java, C, HTML and CSS">
 </td>
 <td width="50%" valign="top">
-
-### ◈ InsightAI
-
-**Enterprise AI Data Intelligence & AutoML Platform**
-
-An AI-powered platform designed to automate the data analytics lifecycle, from data ingestion to predictive modeling and intelligent reporting.
-
-**Engineering Highlights**
-
-- Automated data ingestion, cleaning and EDA.
-- Integrated predictive machine learning workflows.
-- Developed conversational data querying using a local LLM.
-- Implemented Retrieval-Augmented Generation.
-- Automated executive PDF report generation.
-- Integrated MongoDB and SMTP notifications.
-- Containerized with a multi-stage Docker build.
-
-**Stack:** React 18 · TypeScript · FastAPI · MongoDB · Scikit-learn · Pandas · Local LLM · RAG · Docker
-
+  <strong>Frontend engineering</strong><br><br>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,redux,vite,tailwind&theme=dark&perline=4" alt="React, Next.js, Redux, Vite and Tailwind CSS">
 </td>
 </tr>
-
 <tr>
-<td width="50%" valign="top">
-
-### ◈ ElevateAI
-
-**AI-Powered Placement Preparation Platform**
-
-A full-stack platform designed to improve placement preparation through AI assistance, practice modules and performance insights.
-
-**Engineering Highlights**
-
-- Built an AI Resume Assistant for uploaded PDF resumes.
-- Integrated Google Generative AI and OpenRouter APIs.
-- Developed aptitude and coding practice modules.
-- Created a performance analytics dashboard.
-- Implemented JWT authentication.
-- Added OTP email support and Helmet security middleware.
-
-**Stack:** React · Vite · Node.js · Express · MongoDB · JWT · Tailwind CSS · Gemini API · OpenRouter · Nodemailer
-
+<td valign="top">
+  <strong>Backend &amp; data storage</strong><br><br>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,mongodb,mysql,sqlite&theme=dark&perline=4" alt="Node.js, Express, FastAPI, MongoDB, MySQL and SQLite">
 </td>
-<td width="50%" valign="top">
-
-### ◈ Study Notion
-
-**Full-Stack EdTech Platform**
-
-A MERN-based education platform supporting course creation, enrollment and role-based learning experiences.
-
-**Engineering Highlights**
-
-- Designed Admin, Instructor and Student roles.
-- Implemented MVC-based backend architecture.
-- Developed course creation and enrollment workflows.
-- Integrated Razorpay payment processing.
-- Supported 500+ payment transactions.
-- Added a 1–5 star course review system.
-- Integrated Cloudinary for media management.
-
-**Stack:** React.js · Node.js · Express.js · MongoDB · Razorpay API · Cloudinary · JWT
-
+<td valign="top">
+  <strong>ML, deployment &amp; tools</strong><br><br>
+  <img src="https://skillicons.dev/icons?i=sklearn,pytorch,docker,git,github,postman,vscode,vercel&theme=dark&perline=4" alt="scikit-learn, PyTorch, Docker, Git, GitHub, Postman, VS Code and Vercel">
 </td>
 </tr>
 </table>
 
-<div align="center">
+**Data & visualisation** &nbsp; `pandas` `NumPy` `Matplotlib` `Seaborn` `Plotly` `Jupyter`
 
-<a href="https://github.com/codeCraft-Ritik?tab=repositories">
-  <img src="https://img.shields.io/badge/EXPLORE_ALL_PROJECTS-FFFFFF?style=for-the-badge&logo=github&logoColor=000000" />
-</a>
+**Machine learning** &nbsp; `Random Forest` `Gradient Boosting` `SVM` `K-Means` `TreeSHAP`
 
-</div>
+**Language models** &nbsp; `NLP` `RAG` `Ollama` `LangChain` `Gemini` `OpenRouter`
 
----
+**Integrations** &nbsp; `Cloudinary` `Razorpay` `Nodemailer` `Render` `WebSockets`
+
+## Selected Engineering Projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+  <img src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Water%20wave/3D/water_wave_3d.png" width="56" alt="">
+  <h3><a href="https://github.com/codeCraft-Ritik/ResQnet-AI">ResQnet AI ↗</a></h3>
+  <strong>Coastal disaster intelligence</strong>
+  <p>My independent prototype based on SIH problem statement SIH25039 combines coastal observations and citizen reports to simulate emergency response.</p>
+  <ul>
+    <li>Seven sources, including INCOIS, IMD and ISRO, feeding an eight-stage pipeline</li>
+    <li>Bayesian evidence fusion and TreeSHAP risk explanations</li>
+    <li>Distress parsing in English, Hindi and Hinglish</li>
+    <li>A* routing, four JWT roles and 20 documented tests</li>
+  </ul>
+  <sub>React · TypeScript · FastAPI · Python · WebSockets · Docker</sub>
+  <p><a href="https://github.com/codeCraft-Ritik/ResQnet-AI/blob/main/tests/test_routing.py"><strong>Inspect the flooded-road test →</strong></a></p>
+</td>
+<td width="50%" valign="top">
+  <img src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Crystal%20ball/3D/crystal_ball_3d.png" width="56" alt="">
+  <h3><a href="https://github.com/codeCraft-Ritik/InsightAI">InsightAI ↗</a></h3>
+  <strong>Data intelligence &amp; AutoML</strong>
+  <p>A workspace for exploring spreadsheets, comparing predictive models and asking questions about the results.</p>
+  <ul>
+    <li>Schema detection, missing values and outlier handling</li>
+    <li>Exploratory charts and model export</li>
+    <li>Local LLM chat with Ollama and RAG</li>
+    <li>PDF reports, SMTP notifications and multi-stage Docker builds</li>
+  </ul>
+  <sub>React · TypeScript · FastAPI · MongoDB · pandas · scikit-learn</sub>
+  <p><a href="https://github.com/codeCraft-Ritik/InsightAI/blob/main/backend/routes/chat.py"><strong>Explore the chat API →</strong></a></p>
+</td>
+</tr>
+<tr>
+<td valign="top">
+  <img src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Rocket/3D/rocket_3d.png" width="56" alt="">
+  <h3><a href="https://github.com/codeCraft-Ritik/Elevate-AI">Elevate AI ↗</a></h3>
+  <strong>Placement preparation</strong>
+  <p>Students upload a résumé, get feedback and track their practice before interviews.</p>
+  <ul>
+    <li>PDF parsing and résumé analysis with Gemini and OpenRouter</li>
+    <li>Aptitude quizzes, coding practice and performance analytics</li>
+    <li>JWT sessions, email OTPs and Helmet middleware</li>
+  </ul>
+  <sub>React · Vite · Tailwind · Node.js · Express · MongoDB · Nodemailer</sub>
+  <p><a href="https://github.com/codeCraft-Ritik/Elevate-AI/blob/main/backend/routes/resume.js"><strong>Follow a résumé upload →</strong></a></p>
+</td>
+<td valign="top">
+  <img src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Open%20book/3D/open_book_3d.png" width="56" alt="">
+  <h3><a href="https://github.com/codeCraft-Ritik/Study-Notion">StudyNotion ↗</a></h3>
+  <strong>Full-stack learning platform</strong>
+  <p>Instructors publish courses and students enrol, track progress and review lessons.</p>
+  <ul>
+    <li>MVC backend for instructors and students, with an admin role in the design</li>
+    <li>Cloudinary media storage and 1–5 star reviews</li>
+    <li>Payment verification and enrolment tested with 500+ Razorpay test transactions</li>
+  </ul>
+  <sub>React · Node.js · Express · MongoDB · JWT · Razorpay · Cloudinary</sub>
+  <p><a href="https://github.com/codeCraft-Ritik/Study-Notion/blob/main/server/controllers/Payments.js"><strong>Trace checkout to enrolment →</strong></a></p>
+</td>
+</tr>
+</table>
+
+<p align="center"><a href="https://github.com/codeCraft-Ritik?tab=repositories"><strong>Explore all repositories ↗</strong></a></p>
 
 ## Open Source & Community
 
-<div align="center">
+I reproduce bugs, trace them through the code and test the fix before asking maintainers for review. Here are four changes maintainers merged.
 
-### Engineering is better when knowledge is shared.
+| Pull request | What changed |
+|---|---|
+| [ArchiveBox #2018](https://github.com/ArchiveBox/ArchiveBox/pull/2018) | Reusing a tag like `R&D` no longer triggers a duplicate entry error. |
+| [Nhost #5271](https://github.com/nhost/nhost/pull/5271) | File replacements keep the uploaded filename when metadata omits it. |
+| [DevTrack #4275](https://github.com/Priyanshu-byte-coder/devtrack/pull/4275) | Dashboard metrics respect the selected GitHub organisation. |
+| [LibrariesHacked #72](https://github.com/LibrariesHacked/catalogues-library/pull/72) | Catalogue searches run up to five requests at once and return partial results when one service fails. |
 
-</div>
+<details>
+<summary><strong>Debugging notes · Why did the same tag work only once?</strong></summary>
 
-I actively explore open-source ecosystems, investigate real-world issues, understand existing architectures, and work toward meaningful contributions.
+ArchiveBox looked up the original input but saved a normalised version. On the second attempt, the lookup missed the existing row. Saving the same normalised value then broke the database uniqueness rule.
 
-My contribution philosophy:
+I made lookup and storage share a normalisation function and added tests for special characters, HTML and whitespace.
 
-- **Investigate:** Understand the codebase before proposing changes.
-- **Reproduce:** Verify issues with clear and repeatable steps.
-- **Engineer:** Develop focused, maintainable solutions.
-- **Collaborate:** Learn through pull requests, code reviews and community discussions.
+[Read the patch and tests →](https://github.com/ArchiveBox/ArchiveBox/pull/2018/files)
 
-I'm continuously working to improve my ability to navigate large codebases, identify meaningful bugs, and contribute production-quality fixes.
-
-**Milestone:** 1,100+ GitHub contributions across 37 repositories.
-
-<a href="https://github.com/codeCraft-Ritik?tab=overview">Explore my GitHub activity →</a>
-
----
+</details>
 
 ## GitHub Analytics
 
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=codeCraft-Ritik&show_icons=true&hide_border=true&bg_color=0D1117&title_color=FFFFFF&icon_color=60A5FA&text_color=CBD5E1&rank_icon=github" alt="GitHub Statistics" />
-
-<img width="49%" src="https://streak-stats.demolab.com?user=codeCraft-Ritik&theme=transparent&hide_border=true&background=0D1117&ring=60A5FA&fire=60A5FA&currStreakLabel=FFFFFF&sideLabels=CBD5E1&dates=94A3B8" alt="GitHub Streak" />
-
-<br/><br/>
-
-<img width="60%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=codeCraft-Ritik&layout=compact&hide_border=true&bg_color=0D1117&title_color=FFFFFF&text_color=CBD5E1" alt="Top Languages" />
-
-<br/><br/>
-
-<img width="95%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=codeCraft-Ritik&theme=github_dark" alt="Contribution Overview" />
-
-</div>
-
----
+<p align="center">
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=codeCraft-Ritik&theme=tokyonight" alt="GitHub statistics">
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=codeCraft-Ritik&theme=tokyonight" alt="Most committed languages">
+</p>
+<p align="center">
+  <img width="72%" src="https://streak-stats.demolab.com/?user=codeCraft-Ritik&theme=tokyonight&hide_border=true&ring=67E8F9&fire=A78BFA&currStreakLabel=67E8F9" alt="GitHub contribution streak">
+</p>
 
 ## Contribution Activity
 
-<div align="center">
+<p align="center">
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=codeCraft-Ritik&theme=tokyonight" alt="Contribution overview">
+  <img width="100%" src="https://ghchart.rshah.org/38BDF8/codeCraft-Ritik" alt="Contribution calendar">
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=codeCraft-Ritik&theme=tokyonight" alt="Repositories by language">
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=codeCraft-Ritik&theme=tokyonight&timeZone=Asia%2FKolkata" alt="Commits by time of day in India">
+</p>
 
-<img width="100%" src="https://ghchart.rshah.org/60A5FA/codeCraft-Ritik" alt="GitHub Contribution Chart" />
-
-<br/><br/>
-
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=codeCraft-Ritik&theme=github_dark" alt="Repos Per Language" />
-
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=codeCraft-Ritik&theme=github_dark&utcOffset=5.5" alt="Productive Time" />
-
-</div>
-
----
+<p align="center"><a href="https://github.com/codeCraft-Ritik?tab=overview">GitHub activity ↗</a> &nbsp; · &nbsp; <a href="https://github.com/pulls?q=is%3Apr+author%3AcodeCraft-Ritik+is%3Amerged">Merged pull requests ↗</a></p>
 
 ## Problem Solving
 
-I believe strong engineering starts with strong fundamentals.
+I practise data structures and algorithms in **C++**, work through problems in **Python and Java**, and use **SQL** for relational queries. I compare time and space complexity and test edge cases before settling on a solution.
 
-My focus areas include:
-
-- Data Structures & Algorithms.
-- Problem-solving with Python and Java.
-- SQL and relational database queries.
-- Statistical and analytical thinking.
-- Algorithmic complexity and optimization.
-
-<div align="center">
-
-<a href="https://leetcode.com/u/0rP4PsqTIN/">
-  <img src="https://img.shields.io/badge/LEETCODE-Practice-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
-</a>
-
-</div>
-
----
+<a href="https://leetcode.com/u/0rP4PsqTIN/"><img src="https://img.shields.io/badge/LeetCode-View%20profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=FFA116&labelColor=101827" alt="My LeetCode profile"></a>
 
 ## Beyond the Code
 
-<div align="center">
+The part of a project I remember most is often a small detail. A filename disappears after an upload. A tag works once. A road is flooded, but a map still suggests it. Those are the cases I want my tests to catch.
 
-> Great engineering is not about writing more code.  
-> It's about solving the right problem with clarity, precision, and purpose.
+<p align="center"><strong>Think deeply. Build thoughtfully. Improve continuously.</strong></p>
 
-### Think deeply. Build thoughtfully. Improve continuously.
+## Let's Build Something Meaningful
 
-</div>
+I'm open to internships and open-source collaborations across full-stack engineering, data analytics and applied AI. If you're working on a developer tool or a data product, I'd love to hear what you're building.
 
----
+<p align="center">
+  <a href="https://new-portfolio-2026-sigma-puce.vercel.app/"><strong>Explore my portfolio ↗</strong></a> &nbsp; · &nbsp;
+  <a href="https://www.linkedin.com/in/ritikkumar-21dec/"><strong>LinkedIn</strong></a> &nbsp; · &nbsp;
+  <a href="mailto:kritik2131@gmail.com"><strong>kritik2131@gmail.com</strong></a>
+</p>
 
-## Let's Build Something Meaningful.
+<p align="center"><sub>© Ritik Kumar &nbsp; · &nbsp; Designed with curiosity. Built with code.</sub></p>
 
-I'm interested in connecting with developers, engineers, open-source maintainers, and teams working on interesting technology.
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=95&color=0:071A32,48:4630A4,100:007E91" alt="">
 
-Whether it's an engineering challenge, an open-source collaboration, or an opportunity to build something impactful, I'm always open to meaningful conversations.
-
-<div align="center">
-
-<a href="https://new-portfolio-2026-sigma-puce.vercel.app/">
-  <img src="https://img.shields.io/badge/EXPLORE_MY_WORK-FFFFFF?style=for-the-badge&logo=safari&logoColor=000000" />
-</a>
-
-<br/><br/>
-
-<a href="https://www.linkedin.com/in/ritikkumar-21dec/">
-  <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-<a href="https://github.com/codeCraft-Ritik">
-  <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-<a href="mailto:kritik2131@gmail.com">
-  <img src="https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
-
-<br/><br/>
-
-**Designed with curiosity. Built with code.**
-
-*© Ritik Kumar · Always learning, always building.*
-
-</div>
+<!-- 3D icons © Microsoft Corporation · https://github.com/microsoft/fluentui-emoji/blob/main/LICENSE -->
