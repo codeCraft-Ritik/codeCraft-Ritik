@@ -266,7 +266,11 @@ I made lookup and storage share a normalisation function and added tests for spe
   <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=codeCraft-Ritik&theme=github_dark&timeZone=Asia%2FKolkata" alt="Commits by time of day in India">
 </p>
 
-</a> &nbsp; · &nbsp; <a href="https://github.com/pulls?q=is%3Apr+author%3AcodeCraft-Ritik+is%3Amerged">Merged pull requests ↗</a></p>
+<p align="center">
+  <a href="https://github.com/pulls?q=is%3Apr+author%3AcodeCraft-Ritik+is%3Amerged">
+    <img width="414" alt="Merged pull requests ↗" src="https://img.shields.io/badge/Merged%20pull%20requests%20%E2%86%97-0D1117?style=for-the-badge&logo=github&logoColor=BFFF4B&labelColor=0D1117" />
+  </a>
+</p>
 
 ## Problem Solving
 
@@ -294,22 +298,3 @@ function trefoil(t) {
     -sin(3 * t)
   ]
 }
-```
-
-The desktop cover samples 218 points around the knot. Each ring tilts with the curve. Drawing the farthest rings first makes the crossings look three-dimensional. The artwork is a Vega diagram rendered as SVG by Kroki.
-
-</details>
-
-## Let's Build Something Meaningful
-
-I'm open to internships and open-source collaborations across full-stack engineering, data analytics and applied AI. If you're working on a developer tool or a data product, I'd love to hear what you're building.
-
-<p align="center">
-  <a href="https://new-portfolio-2026-sigma-puce.vercel.app/"><strong>Explore my portfolio ↗</strong></a> &nbsp; · &nbsp;
-  <a href="https://www.linkedin.com/in/ritikkumar-21dec/"><strong>LinkedIn</strong></a> &nbsp; · &nbsp;
-  <a href="mailto:kritik2131@gmail.com"><strong>kritik2131@gmail.com</strong></a>
-</p>
-
-<img width="100%" alt="Think deeply. Build thoughtfully. Improve continuously." src="https://kroki.io/vega/svg/eNrVU01vnDAQ_StookrJxlDbfHNsTz1UPaRSVFV78IJZrAWbYpNmu-K_V4b9gCT9UJVL94BWM_PezHszPsB3UZgKMkIxRlBxsa0MZBRTBBuW77ad6mUBGVzhBG8IBgSsN0qLHxwykEpyQNCyohByCxlGUDDDIPt6AMkaW7LtRAEITMekLlXXjDmzb21O8289l7ml0IZ1ZiTQRrV2gBgB05BNhMN6QGfKinWNkiLX_8Ab0AUtOmMsR18zQMAf224q6BvPlr0NCBxROzvJGkHDup2et-x4bixW5qrgkB2gbwtmxn-P9vPA6p5DFiTJgGA_i-ABnVZwjsXURk-7OIdpZMOlqOtZ8ADbjhWCS2OnYIVgNUxip_lUWWo-OZCrWlllVwTTlPqj-lOazNLHTQ_rwf4uFul9s1GWvexUYztPu55WPPxGvBZbyWrIIEzx7cXXN9Rf0QhOhpyrSHhb1kp117MVUP_mWDud3sVRG6pYO49BLrq85vDcLbhK4hSnY0q1LBdmsQuPpEvJLTPVc8GXA_yF6hE26_rR9X3s4PcuSRIHOy7xU8dNQ8f1I8el-I7Q2EmIQ-LA8f07GkWO6zs-JY4bjJJNp3Z84VGl6-s4PZq5W6UR8pIIeVF6cwHcPzkr4kXhgBb3mBL8zP7gQktoONLlrOZfljvy_HClhbw-lYZeNGv96eLtGeKl1PUCujoiYOm04Y9_9YDSJ-9nfBMjeOb350rInVNw3tZ7bzwDJRcFmkntat6J8pS9W56VH790PKVfRiU7Qe6fPtAY49cRRXD8gqp3vagLx1Sq31am7Ov_VFsYvKDtQ9N26oE7uZJGyF71-nXVbcqyDDZ_UrcefgLOBT5r">
-
-<p align="center"><sub>© Ritik Kumar &nbsp; · &nbsp; Designed with curiosity. Built with code.</sub></p>
