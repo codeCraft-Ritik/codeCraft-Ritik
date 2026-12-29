@@ -266,7 +266,7 @@ I made lookup and storage share a normalisation function and added tests for spe
   <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=codeCraft-Ritik&theme=github_dark&timeZone=Asia%2FKolkata" alt="Commits by time of day in India">
 </p>
 
-<p align="center"><a href="https://github.com/codeCraft-Ritik?tab=overview">GitHub activity ↗</a> &nbsp; · &nbsp; <a href="https://github.com/pulls?q=is%3Apr+author%3AcodeCraft-Ritik+is%3Amerged">Merged pull requests ↗</a></p>
+</a> &nbsp; · &nbsp; <a href="https://github.com/pulls?q=is%3Apr+author%3AcodeCraft-Ritik+is%3Amerged">Merged pull requests ↗</a></p>
 
 ## Problem Solving
 
