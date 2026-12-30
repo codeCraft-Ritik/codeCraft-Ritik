@@ -110,7 +110,7 @@ Instructors publish courses and students enrol, track progress and review lesson
 
 ## About Me
 
-I'm **Ritik Kumar**, a BCA student specialising in **Data Analytics** at Amity University Online. I build responsive web applications, backend APIs and machine learning pipelines.
+I'm **Ritik Kumar**, a BCA student specialising in **Data Analytics**. I build responsive web applications, backend APIs and machine learning pipelines.
 
 **What can someone do with a prediction?** That question connects my projects. In my logistics work, it means identifying a delivery that might arrive late. In ResQnet AI, it means showing how a flooded road changes the route to a shelter.
 
